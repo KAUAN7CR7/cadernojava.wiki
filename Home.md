@@ -47,5 +47,5 @@ println (myText)
 }
 
 ***
-3- Operadores matemáticos Kotlin:
-4-Condição if else kotlin
+3- Operadores matemáticos Kotlin:https://github.com/KAUAN7CR7/cadernojava/blob/main/main.kt
+4-Condição if else kotlin:
