@@ -21,9 +21,9 @@ fun main() {
 
 println("Olá Mundo")
 
-var nome = "Giovanna"
+var nome = "kauan"
 
-val nascimento = 2006
+val nascimento = 2005
 
 println(nome)
 // exibe o nome println(nascimento)
@@ -45,3 +45,7 @@ println (myBoolean)
 println (myText)
 
 }
+
+***
+3- Operadores matemáticos Kotlin:
+4-Condição if else kotlin
