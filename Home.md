@@ -54,3 +54,4 @@ println (myText)
 4-Condição if else kotlin:https://github.com/KAUAN7CR7/cadernojava/blob/main/main%20(2).kt
 ***
 5-
+https://github.com/KAUAN7CR7/cadernojava/blob/main/main%20(5).kt
